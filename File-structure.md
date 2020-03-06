@@ -24,7 +24,7 @@ The data order varies between the files.
 ### ray.lng
 - Localization (encrypted language blocks)
 
-### Event manifest files (.mlt)
+### Event manifest files (.mlt) (Designer only)
 These files are engine files which contain a list of event definitions. These are used in the level editor tool. The end of the file contain the always events, with the events they're connected to.
 
 ### Event localization files (.wld) (Designer only)
