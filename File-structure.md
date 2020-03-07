@@ -1,7 +1,7 @@
 ## PC
 The game uses simple xor byte encryption. The key varies depending on the file and sometimes game release.
 
-Rayman Designer and the educational games have a lot more data block encrypted than Rayman 1. Those games also have a 10-byte long header in every file, split into two values read as strings (5 bytes each).
+Rayman Designer and the educational games have a lot more data block encrypted than Rayman 1. Those games also have a 12-byte long header in every file, split into two values read as strings (5 bytes each) and a third unknown 16-bit value.
 
 ### Level files (.lev)
 - Map properties
