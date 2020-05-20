@@ -1,3 +1,6 @@
+> _**NOTE: This information is outdated!**_
+
+
 ## PC
 The game uses simple xor byte encryption. The key varies depending on the file and sometimes game release.
 
