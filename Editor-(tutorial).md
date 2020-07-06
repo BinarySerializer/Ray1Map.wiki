@@ -32,7 +32,26 @@ In the events properties window you can modify individual properties for the sel
 - **SubEtat**: The object sub-state
 - **Offset BX**: The sprite pivot x position
 - **Offset BY**: The sprite pivot y position
-- **X**: 
-- **X**: 
-- **X**: 
-- **X**: 
+- **Offset HY**: The offset of the sprite collision if follow is enabled
+- **Follow Sprite**: The sprite which has collision if follow is enabled
+- **Hit Points**: The amount of hitpoints if an enemy, otherwise a generic other data value used differently for different events
+- **Hit Sprite**: The sprite which takes damage
+- **Anim Index**: An outdated property which will be removed and currently does not function
+- **Layer**: An outdated property which currently does not function
+- **Follow Enabled**: Indicates if the sprite has collision
+- **Type**: The event type which determines its behavior
+
+## Event commands
+Just besides the properties window is the commands window. This shows the commands for the currently selected event. These can currently not be modified.
+
+## Adding/removing events
+Events can be added by pressing the middle mouse button and removed by pressing delete. The added event will be of the type as specified in the drop-down on the top.
+
+# Links
+The links editor allows the event links to be modified. This is done by dragging the lines connected to each event and connecting them. To enable a link chain you must press the middle mouse button on top of them.
+
+# Tiles
+(...)
+
+# Types
+(...)
