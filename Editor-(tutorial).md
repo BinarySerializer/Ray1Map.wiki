@@ -13,7 +13,7 @@ On the very top is the toolbar with the following options:
 # Events
 The events editor allows the in-level objects to be modified. Events can be selected with the mouse and dragged around the map. The events property window to the left will allow the currently selected event's properties to be modified.
 
-## Event types
+### Event types
 Events are split into 4 types:
 
 - **Normal**: These will appear in the level in-game and are always visible in the editor.
@@ -21,7 +21,7 @@ Events are split into 4 types:
 - **Editor**: These are special events which are never visible in-game (only exception is the Rayman Designer event editor). These are only visible in the editor if the setting to show them is enabled.
 - **Rayman**: Rayman is a special event which is always loaded in memory in the game. For game modes which support memory loading he will be placed automatically in the map at position (0, 0) and marked as an always event. Any edits to this event will not be saved as he is always hard-coded in the game engine.
 
-## Event properties
+### Event properties
 In the events properties window you can modify individual properties for the selected event.
 
 - **X**: The x position
@@ -41,10 +41,10 @@ In the events properties window you can modify individual properties for the sel
 - **Follow Enabled**: Indicates if the sprite has collision
 - **Type**: The event type which determines its behavior
 
-## Event commands
+### Event commands
 Just besides the properties window is the commands window. This shows the commands for the currently selected event. These can currently not be modified.
 
-## Adding/removing events
+### Adding/removing events
 Events can be added by pressing the middle mouse button and removed by pressing delete. The added event will be of the type as specified in the drop-down on the top.
 
 # Links
