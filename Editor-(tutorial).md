@@ -25,10 +25,13 @@ Events are split into 4 types:
 In the events properties window you can modify individual properties for the selected event.
 
 - **X**: The x position
-- **X**: 
-- **X**: 
-- **X**: 
-- **X**: 
+- **Y**: The y position
+- **DES**: The graphics data to use based on the loaded ones. This property does not work when loading from memory.
+- **ETA**: The state data to use based on the loaded ones. This property does not work when loading from memory.
+- **Etat**: The main object state
+- **SubEtat**: The object sub-state
+- **Offset BX**: The sprite pivot x position
+- **Offset BY**: The sprite pivot y position
 - **X**: 
 - **X**: 
 - **X**: 
