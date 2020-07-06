@@ -1,0 +1,35 @@
+The map editor is currently a work in process and might change. This tutorial is up to date as of July 6th 2020. Most of the editor functionality has been recreated from Rayman Designer and the Mapper.
+
+# Toolbar
+On the very top is the toolbar with the following options:
+
+- **Load**: Currently does nothing, maps are loaded on play.
+- **Save**: Attempts to save the loaded map. This isn't supported for all game modes yet.
+- **Save as PNG**: A temporary option which will be moved. This creates a screenshot of the loaded map and saves to a .png file. Certain events get disabled when doing so, such as always and editor ones.
+
+- **Mode**: Switches the edit mode. Each mode is explained below.
+- **Visibility**: Toggles what should be visible in the editor.
+
+# Events
+The events editor allows the in-level objects to be modified. Events can be selected with the mouse and dragged around the map. The events property window to the left will allow the currently selected event's properties to be modified.
+
+## Event types
+Events are split into 4 types:
+
+- **Normal**: These will appear in the level in-game and are always visible in the editor.
+- **Always**: These are special events which are only visible at certain points in-game, for example the bullets the Hunter enemy fires. These are only visible in the editor if the setting to show them is enabled. The placement on the map for these does not matter. The default placement for most of these are -32000, but these get moved to the bottom-right part of the map so that they're visible in the editor.
+- **Editor**: These are special events which are never visible in-game (only exception is the Rayman Designer event editor). These are only visible in the editor if the setting to show them is enabled.
+- **Rayman**: Rayman is a special event which is always loaded in memory in the game. For game modes which support memory loading he will be placed automatically in the map at position (0, 0) and marked as an always event. Any edits to this event will not be saved as he is always hard-coded in the game engine.
+
+## Event properties
+In the events properties window you can modify individual properties for the selected event.
+
+- **X**: The x position
+- **X**: 
+- **X**: 
+- **X**: 
+- **X**: 
+- **X**: 
+- **X**: 
+- **X**: 
+- **X**: 
