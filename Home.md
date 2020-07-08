@@ -3,3 +3,4 @@ Welcome to the Ray1Map wiki! Here you can find information on the file structure
 Index:
 - [Terminology](Terminology)
 - [File structure](File-structure)
+- [Editor (tutorial)](Editor-(tutorial))
