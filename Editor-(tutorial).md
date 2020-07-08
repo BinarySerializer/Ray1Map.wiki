@@ -51,7 +51,11 @@ Events can be added by pressing the middle mouse button and removed by pressing 
 The links editor allows the event links to be modified. This is done by dragging the lines connected to each event and connecting them. To enable a link chain you must press the middle mouse button on top of them.
 
 # Tiles
-(...)
+The tiles editor allows the tiles in the level to be modified from the tiles available in the level's tilemap. When in tile mode you can select existing tiles by dragging the mouse on them. Once selected they will follow the cursor until you change the selection or press escape.
+Selected tiles can be pasted onto existing tiles by pressing Ctrl+V or tiled by dragging while holding down Ctrl. If you want to copy tiles not currently in the map you can so by selecting the "template" to access the full tilemap. This button acts as a toggle, so pressing it again will re-enter the map.
 
 # Types
-(...)
+In the types editor you select a collision type from the toolbar and paste it into the map by holding Ctrl while dragging with the mouse. Selecting a tile without holding down Ctrl will remove its collision.
+
+# Undo/redo
+Tile and type edits support editing history, meaning you can undo/redo your changes. This is done by pressing Ctrl+Z to undo and Ctrl+Shift+Z to redo.
