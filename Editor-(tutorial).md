@@ -35,9 +35,7 @@ In the events properties window you can modify individual properties for the sel
 - **Offset HY**: The offset of the sprite collision if follow is enabled
 - **Follow Sprite**: The sprite which has collision if follow is enabled
 - **Hit Points**: The amount of hitpoints if an enemy, otherwise a generic other data value used differently for different events
-- **Hit Sprite**: The sprite which takes damage
-- **Anim Index**: An outdated property which will be removed and currently does not function
-- **Layer**: An outdated property which currently does not function
+- **Hit Sprite**: If under 253, the sprite which has collision, if above 253, use type ZDC collision
 - **Follow Enabled**: Indicates if the sprite has collision
 - **Type**: The event type which determines its behavior
 
