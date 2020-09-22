@@ -18,7 +18,7 @@ In the Mapper the always events have a slightly different structure to normal ev
 - **FollowSprite**: Specifies which sprite has the collision.
 - **OffsetHY**: Specifies the collision offset from the follow sprite on the y-axis.
 - **HitPoints**: Specifies the hitpoints for an enemy or a special event-specific value (such as a flip flag, color flag etc.)
-- **HitSprite**: Specifies which sprite Rayman has to hit to damage the enemy.
+- **HitSprite**: If under 253, the sprite which has collision, if above 253, use type ZDC collision
 
 In every platform, except Jaguar, the events are in blocks of around 100 bytes each in memory (in most versions they're stored like this in the files too, however some platforms like GBA convert it from a more standard format to avoid storing unnecessary data). The majority of these bytes are temporary values which get filled in during runtime. These are anything from pointers to temporary copies of values. The original event values are never modified since they need to be kept for when the event respawns.
 
